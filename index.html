@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Henrique Silva Xavier — Developer Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Cabinet+Grotesk:wght@400;500;700;800&family=Exo+2:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="favicon-removebg.png" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+<script defer data-domain="henriquesilvaxavier.github.io"
+        src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div id="cursor"></div>
+<div id="cursor-dot"></div>
+
+<!-- Starfield canvas -->
+<canvas id="starfield"></canvas>
+
+<!-- Nebula layers -->
+<div class="nebula n1"></div>
+<div class="nebula n2"></div>
+<div class="nebula n3"></div>
+<div class="nebula n4"></div>
+
+<!-- Skill tooltip -->
+<div id="skill-tooltip"></div>
+
+<!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+<nav>
+  <div class="nav-inner">
+    <img src="hsx logo.png" alt="Logo" class="nav-logo">
+    <ul class="nav-links">
+      <li><a href="#hero">Apresentation</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#languages">Languages</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+<div class="wrapper">
+  <div class="hero orbit-in" id="hero">
+    <div>
+      <div class="hero-eyebrow">Available for opportunities</div>
+      <h1 id="full-name">Henrique<em>Silva Xavier</em></h1>
+      <div class="hero-avatar-wrap mobile-avatar">
+        <img src="formatura.jpeg" alt="Foto de Henrique Silva Xavier" class="hero-avatar">
+        <div class="avatar-planet"></div>
+        <div class="avatar-planet2"></div>
+      </div>
+      <p class="hero-sub">
+        Full Stack Developer focused on web applications, AI, and data. Experience with React, Node, Python, and Spring Boot — building complete systems from front to back. Passionate about high-impact solutions with Artificial Intelligence.
+      </p>
+      <div class="hero-location">Recife, Pernambuco, Brazil</div>
+      <div class="hero-contacts">
+        <span class="contact-pill">
+          <img src="whatsapp 1.png" alt="WhatsApp" onerror="this.style.display='none'">
+          (81) 98552-1110
+        </span>
+        <a href="mailto:henriquesx44@gmail.com" class="contact-pill">✉ henriquesx44@gmail.com</a>
+        <a href="https://www.linkedin.com/in/henrique-silva-xavier-3a4047241/" target="_blank" class="contact-pill">
+          <img src="linkedin 1.png" alt="LinkedIn" onerror="this.style.display='none'"> LinkedIn
+        </a>
+        <a href="https://github.com/henriquesilvaxavier" target="_blank" class="contact-pill">
+          <img src="github 1.png" alt="GitHub" onerror="this.style.display='none'"> GitHub
+        </a>
+        <a href="https://www.instagram.com/henriquesilvaxavier8/" target="_blank" class="contact-pill">
+          <img src="instagram 1.png" alt="Instagram" onerror="this.style.display='none'"> Instagram
+        </a>
+      </div>
+      <a href="curriculo-img.png" download="Henrique_Silva_Xavier_CV.png" class="download-btn">
+        ↓ Download Resume
+      </a>
+    </div>
+    <div class="hero-avatar-wrap desktop-avatar">
+      <img src="formatura.jpeg" alt="Foto de Henrique Silva Xavier" class="hero-avatar">
+      <div class="avatar-planet"></div>
+      <div class="avatar-planet2"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════════════════════ EDUCATION ═════════════════════════ -->
+<div class="wrapper" id="education">
+  <section>
+    <p class="sec-label">Background</p>
+    <h2 class="sec-title">Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card orbit-in">
+        <img src="senac.jpeg" class="edu-logo" alt="Logo SENAC">
+        <div class="edu-body">
+          <h3>Systems Analysis and Development</h3>
+          <div class="school">SENAC</div>
+          <div class="meta">Associate Degree</div>
+          <div class="meta">Aug 2023 — Dec 2025</div>
+        </div>
+      </div>
+      <div class="edu-card orbit-in">
+        <img src="codai.jpeg" class="edu-logo" alt="Logo da UFRPE">
+        <div class="edu-body">
+          <h3>High School</h3>
+          <div class="school">CODAI / UFRPE</div>
+          <div class="meta">2020 — 2022</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════════════════════════ CERTIFICATES ═════════════════════════ -->
+<div class="wrapper" id="certificates">
+  <section>
+    <p class="sec-label">Achievements</p>
+    <h2 class="sec-title">Certificates</h2>
+    <div class="cert-grid">
+      <div class="cert-card orbit-in">
+        <div class="cert-medal">🥉</div>
+        <div class="cert-body">
+          <div class="cert-title">Bronze Medal — OBMEP</div>
+          <div class="cert-org">Brazilian Mathematical Olympiad</div>
+        </div>
+      </div>
+      <div class="cert-card orbit-in"><img src="voluntariado recnplay.png" class="cert-img" alt="Rec'N'Play"><div class="cert-body"><div class="cert-title">Rec'N'Play Volunteering</div><div class="cert-org">Rec'N'Play</div></div></div>
+      <div class="cert-card orbit-in"><img src="analise de dados.png" class="cert-img" alt="Data Analysis"><div class="cert-body"><div class="cert-title">Data Analysis Intensive</div><div class="cert-org">Hashtag Treinamentos</div></div></div>
+      <div class="cert-card orbit-in"><img src="hashtag python.png" class="cert-img" alt="Python"><div class="cert-body"><div class="cert-title">Python Journey</div><div class="cert-org">Hashtag Treinamentos</div></div></div>
+      <div class="cert-card orbit-in"><img src="rocketseat 1.png" class="cert-img" alt="Rocketseat"><div class="cert-body"><div class="cert-title">Rocketseat Knowledge Trail</div><div class="cert-org">Rocketseat</div></div></div>
+      <div class="cert-card orbit-in"><img src="certificado deloitte bootcamp java.png" class="cert-img" alt="Bootcamp da Deloitte"><div class="cert-body"><div class="cert-title">Java Bootcamp</div><div class="cert-org">Deloitte</div></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════════════════════════ SKILLS ═════════════════════════ -->
+<div id="skills">
+  <div class="orbit-section">
+    <div class="wrapper" style="width:100%;text-align:center;">
+      <p class="sec-label" style="justify-content:center;">Expertise</p>
+      <h2 class="sec-title">Skills</h2>
+      <p class="orbit-subtitle">Closer to the center = higher mastery. Hover icons to see names.</p>
+    </div>
+
+    <div class="orbit-wrapper">
+      <div class="orbit-system" id="orbitSystem">
+        <div class="orbit-center">FULL-STACK</div>
+
+        <!-- ring 1 soft skills -->
+        <div class="orbit-ring" id="ring1" data-base-d="180">
+          <div class="skill-icon soft" data-a="270"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7" stroke-width="2"/><path d="M21 3v6h-6" stroke-width="2"/></svg><span class="skill-label">Persistence</span></div>
+          <div class="skill-icon soft" data-a="315"><svg viewBox="0 0 24 24"><path d="M12 3v6l4-4M12 21v-6l-4 4" stroke-width="2"/><circle cx="12" cy="12" r="9" stroke-width="2"/></svg><span class="skill-label">Adaptability</span></div>
+          <div class="skill-icon soft" data-a="0"><svg viewBox="0 0 24 24"><path d="M4 19h16M4 15l4-4 4 4 8-8" stroke-width="2"/></svg><span class="skill-label">Analytical</span></div>
+          <div class="skill-icon soft" data-a="45"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke-width="2"/></svg><span class="skill-label">Results-oriented</span></div>
+          <div class="skill-icon soft" data-a="90"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2"/><path d="M9 9a3 3 0 115 1c0 2-3 2-3 4" stroke-width="2"/></svg><span class="skill-label">Problem Solving</span></div>
+          <div class="skill-icon soft" data-a="135"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12" stroke-width="2"/><circle cx="12" cy="12" r="9" stroke-width="2"/></svg><span class="skill-label">Continuous Learning</span></div>
+          <div class="skill-icon soft" data-a="180"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 20a4 4 0 10-8 0" stroke-width="2"/><circle cx="12" cy="10" r="4" stroke-width="2"/><path d="M23 20a4 4 0 00-6-3.46M1 20a4 4 0 016-3.46" stroke-width="2"/></svg><span class="skill-label">Teamwork</span></div>
+        </div>
+
+        <!-- ring 2 -->
+        <div class="orbit-ring" id="ring2" data-base-d="280">
+          <div class="skill-icon ai" data-a="270"><img src="https://skillicons.dev/icons?i=py"/><span class="skill-label">Python</span></div>
+          <div class="skill-icon testing" data-a="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg"/><span class="skill-label">Insomnia</span></div>
+          <div class="skill-icon ux" data-a="30"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"/><span class="skill-label">Figma</span></div>
+          <div class="skill-icon frontend" data-a="90"><img src="https://skillicons.dev/icons?i=html"/><span class="skill-label">HTML</span></div>
+          <div class="skill-icon devops" data-a="150"><img src="https://skillicons.dev/icons?i=git"/><span class="skill-label">Git</span></div>
+          <div class="skill-icon ai" data-a="330"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"/><span class="skill-label">Jupyter</span></div>
+        </div>
+
+        <!-- ring 3 -->
+        <div class="orbit-ring" id="ring3" data-base-d="390">
+          <div class="skill-icon frontend" data-a="0"><img src="https://skillicons.dev/icons?i=css"/><span class="skill-label">CSS</span></div>
+          <div class="skill-icon frontend" data-a="60"><img src="https://skillicons.dev/icons?i=tailwind"/><span class="skill-label">Tailwind</span></div>
+          <div class="skill-icon ai" data-a="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"/><span class="skill-label">Scikit-learn</span></div>
+          <div class="skill-icon frontend" data-a="180"><img src="https://skillicons.dev/icons?i=js"/><span class="skill-label">JavaScript</span></div>
+          <div class="skill-icon data" data-a="240"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/><span class="skill-label">Pandas</span></div>
+          <div class="skill-icon backend" data-a="300"><img src="https://skillicons.dev/icons?i=java"/><span class="skill-label">Java</span></div>
+        </div>
+
+        <!-- ring 4 -->
+        <div class="orbit-ring" id="ring4" data-base-d="510">
+          <div class="skill-icon frontend" data-a="0"><img src="https://skillicons.dev/icons?i=bootstrap"/><span class="skill-label">Bootstrap</span></div>
+          <div class="skill-icon frontend" data-a="45"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chartjs/chartjs-original.svg"/><span class="skill-label">Chart.js</span></div>
+          <div class="skill-icon data" data-a="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"/><span class="skill-label">Matplotlib</span></div>
+          <div class="skill-icon data" data-a="135"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/><span class="skill-label">NumPy</span></div>
+          <div class="skill-icon database" data-a="180"><img src="https://skillicons.dev/icons?i=sqlite"/><span class="skill-label">SQLite</span></div>
+          <div class="skill-icon database" data-a="225"><img src="https://skillicons.dev/icons?i=mysql"/><span class="skill-label">MySQL</span></div>
+          <div class="skill-icon backend" data-a="270"><img src="https://skillicons.dev/icons?i=flask"/><span class="skill-label">Flask</span></div>
+          <div class="skill-icon data" data-a="315"><img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/microsoft-power-bi-8aa1an9fwajyvhbtwbp9ge.png/microsoft-power-bi-j2ar1geax9jerhy4ixyb9p.png?_a=DATAiZAAZAA0"/><span class="skill-label">Power BI</span></div>
+        </div>
+
+        <!-- ring 5 -->
+        <div class="orbit-ring" id="ring5" data-base-d="640">
+          <div class="skill-icon ai" data-a="0"><img src="https://skillicons.dev/icons?i=tensorflow"/><span class="skill-label">TensorFlow</span></div>
+          <div class="skill-icon backend" data-a="30"><img src="https://skillicons.dev/icons?i=django"/><span class="skill-label">Django</span></div>
+          <div class="skill-icon backend" data-a="60"><img src="https://skillicons.dev/icons?i=spring"/><span class="skill-label">Spring</span></div>
+          <div class="skill-icon backend" data-a="90"><img src="https://skillicons.dev/icons?i=php"/><span class="skill-label">PHP</span></div>
+          <div class="skill-icon database" data-a="120"><img src="https://skillicons.dev/icons?i=postgresql"/><span class="skill-label">PostgreSQL</span></div>
+          <div class="skill-icon backend" data-a="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg"/><span class="skill-label">Prisma</span></div>
+          <div class="skill-icon mobile" data-a="180"><img src="https://skillicons.dev/icons?i=react"/><span class="skill-label">React Native</span></div>
+          <div class="skill-icon frontend" data-a="210"><img src="https://skillicons.dev/icons?i=react"/><span class="skill-label">React</span></div>
+          <div class="skill-icon testing" data-a="240"><img src="https://skillicons.dev/icons?i=jest"/><span class="skill-label">Jest</span></div>
+          <div class="skill-icon database" data-a="270"><img src="https://skillicons.dev/icons?i=mongodb"/><span class="skill-label">MongoDB</span></div>
+          <div class="skill-icon backend" data-a="300"><img src="https://skillicons.dev/icons?i=laravel"/><span class="skill-label">Laravel</span></div>
+          <div class="skill-icon testing" data-a="330"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"/><span class="skill-label">Postman</span></div>
+        </div>
+
+        <!-- ring 6 -->
+        <div class="orbit-ring" id="ring6" data-base-d="760">
+          <div class="skill-icon ai" data-a="0"><img src="https://cdn.simpleicons.org/gradio/FF7C00"/><span class="skill-label">Gradio</span></div>
+          <div class="skill-icon backend" data-a="72"><img src="https://skillicons.dev/icons?i=nodejs"/><span class="skill-label">Node.js</span></div>
+          <div class="skill-icon backend" data-a="144"><img src="https://skillicons.dev/icons?i=express"/><span class="skill-label">Express</span></div>
+          <div class="skill-icon devops" data-a="216"><img src="https://skillicons.dev/icons?i=azure"/><span class="skill-label">Azure</span></div>
+          <div class="skill-icon testing" data-a="288"><img src="https://skillicons.dev/icons?i=selenium"/><span class="skill-label">Selenium</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item" data-category="soft"><div class="legend-dot" style="border-color:var(--soft)"></div>Soft Skills</div>
+      <div class="legend-item" data-category="ai"><div class="legend-dot" style="border-color:var(--ai)"></div>AI / ML</div>
+      <div class="legend-item" data-category="data"><div class="legend-dot" style="border-color:var(--data)"></div>Data Science</div>
+      <div class="legend-item" data-category="frontend"><div class="legend-dot" style="border-color:var(--frontend)"></div>Frontend</div>
+      <div class="legend-item" data-category="backend"><div class="legend-dot" style="border-color:var(--backend)"></div>Backend</div>
+      <div class="legend-item" data-category="database"><div class="legend-dot" style="border-color:var(--database)"></div>Database</div>
+      <div class="legend-item" data-category="devops"><div class="legend-dot" style="border-color:var(--devops)"></div>DevOps</div>
+      <div class="legend-item" data-category="testing"><div class="legend-dot" style="border-color:var(--testing)"></div>Testing</div>
+      <div class="legend-item" data-category="mobile"><div class="legend-dot" style="border-color:var(--mobile)"></div>Mobile</div>
+      <div class="legend-item" data-category="ux"><div class="legend-dot" style="border-color:var(--ux)"></div>UX / Design</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════════════════════ LANGUAGES ═════════════════════════ -->
+<div class="wrapper" id="languages">
+  <section>
+    <p class="sec-label">Communication</p>
+    <h2 class="sec-title">English Proficiency</h2>
+    <div class="lang-card orbit-in">
+      <div class="lang-item">
+        <div class="lang-top"><span>Reading</span><span class="level-badge c1">C1</span></div>
+        <div class="lang-bar"><div class="lang-fill c1"></div></div>
+      </div>
+      <div class="lang-item">
+        <div class="lang-top"><span>Listening</span><span class="level-badge b2">B2</span></div>
+        <div class="lang-bar"><div class="lang-fill b2"></div></div>
+      </div>
+      <div class="lang-item">
+        <div class="lang-top"><span>Speaking</span><span class="level-badge b2">B2</span></div>
+        <div class="lang-bar"><div class="lang-fill b2"></div></div>
+      </div>
+      <div class="lang-item">
+        <div class="lang-top"><span>Writing</span><span class="level-badge b1">B1</span></div>
+        <div class="lang-bar"><div class="lang-fill b1"></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════════════════════════ PROJECTS ═════════════════════════ -->
+<div class="wrapper" id="projects">
+  <section>
+    <p class="sec-label">Work</p>
+    <h2 class="sec-title">Projects</h2>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Front-end</button>
+      <button class="filter-btn" data-filter="backend">Back-end</button>
+      <button class="filter-btn" data-filter="data">Data Science</button>
+      <button class="filter-btn" data-filter="mobile">Mobile</button>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-year"><span>2024</span></div>
+
+      <div class="timeline-item" data-tags="frontend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Nebelfeld Dictionary</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-nebelfeld.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-nebelfeld.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Multilingual website to search words in different languages — definitions, synonyms, example phrases, spelling correction, pronunciation in different accents, and highlighted words section.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html" title="HTML"><img src="https://skillicons.dev/icons?i=css" title="CSS"><img src="https://skillicons.dev/icons?i=js" title="JavaScript">
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/HenriqueSilvaXavier/dicionarioNebelfeld.github.io" class="btn-gh primary">GitHub</a>
+            <a href="https://henriquesilvaxavier.github.io/dicionarioNebelfeld.github.io/" target="_blank" class="btn-gh secondary">Deploy ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>CEPDistância</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-cepdistancia.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback" poster="cepdistancia-celular.jpeg"><source src="video-celular-cepdistancia.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Uses the ViaCEP API to calculate the distance between two Brazilian ZIP codes entered by the user, over a world map background.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html" title="HTML"><img src="https://skillicons.dev/icons?i=css" title="CSS"><img src="https://skillicons.dev/icons?i=js" title="JavaScript">
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/HenriqueSilvaXavier/CEPDistancia.github.io" class="btn-gh primary">GitHub</a>
+            <a href="https://henriquesilvaxavier.github.io/CEPDistancia.github.io/" target="_blank" class="btn-gh secondary">Deploy ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="mobile">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Notex App</h3>
+          <div class="devices-container" style="justify-content:center;">
+            <div class="mobile-container" id="notex-container" style="width:38%"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback" poster="notex.png"><source src="video-notex.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">App for Mediotec students to view grades, subjects, teachers, schedules, academic reports, and the calendar.</p>
+          <div class="stacks">
+            <img src="https://cms-assets.tutsplus.com/uploads/users/1125/posts/29791/preview_image/RN.jpg" title="React Native">
+            <img src="https://skillicons.dev/icons?i=typescript" title="TypeScript">
+            <img src="https://skillicons.dev/icons?i=sqlite" title="SQLite">
+            <img src="https://skillicons.dev/icons?i=prisma" title="Prisma">
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/HenriqueSilvaXavier/Notex-Mobile-PI" class="btn-gh primary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Vitae.ai</h3>
+          <img src="Vitae.png" class="img-projeto" alt="Vitae.ai">
+          <p class="proj-desc">A React front-end that communicates with an AI backend to analyze resumes, give improvement suggestions, and rate them.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=react" title="React"><img src="https://skillicons.dev/icons?i=py" title="Python"><img src="https://skillicons.dev/icons?i=sqlite" title="SQLite"><img src="https://skillicons.dev/icons?i=flask" title="Flask">
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/HenriqueSilvaXavier/Vitae.ai-Residencia" class="btn-gh primary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-year"><span>2025</span></div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>ToDoList</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-toDoList.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback" poster="toDoList-celular.jpeg"><source src="video-celular-toDoList.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Django project to create, edit, read and delete tasks with three categories — In Progress, Completed, and Not Done — and the ability to move tasks between them.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=py"><img src="https://skillicons.dev/icons?i=django"><img src="https://skillicons.dev/icons?i=sqlite">
+          </div>
+          <div class="proj-links"><a href="https://github.com/Elias969/Django_Tarefas.github.io" class="btn-gh primary">GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="data">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Consumo Energético</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-consumoEnergetico.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-consumoEnergetico.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Built with Gradio and Pandas, using Pyotp and QRcode for MFA sign-in/sign-up. Displays predictions from Scikit-Learn models and Matplotlib charts.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=py"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmhRoEHG6jt0ZCtTf39On6QihNKVDYKGCdw&s" title="Gradio"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRYs547v2gOR_xdllUqcUxfq25_7TeDqTrLg&s" title="Pandas"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/250px-Matplotlib_icon.svg.png" title="Matplotlib"><img src="https://skillicons.dev/icons?i=sklearn"><img src="https://img.icons8.com/color/1200/numpy.jpg" title="Numpy"><img src="https://yt3.googleusercontent.com/XNIcd1v2bK-ST8XcAGuDJshPImz1W88I2gWpKgtTxTGCXn2LDUBhViufHpv1u5j0B4mr574=s900-c-k-c0x00ffffff-no-rj" title="Plotly">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/consumo_energetico" class="btn-gh primary">GitHub</a><a href="https://consumo-energetico2-6.onrender.com/" target="_blank" class="btn-gh secondary">Deploy ↗</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>CodeStore</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-codestore.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-codestore.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">E-commerce web app for IT, gamer, and design audiences. Peripherals, devices, cables and more — built with Tailwind and a Node/Express/SQLite backend API.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=tailwind"><img src="https://skillicons.dev/icons?i=nodejs"><img src="https://skillicons.dev/icons?i=express"><img src="https://skillicons.dev/icons?i=sqlite">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/CodeStore" class="btn-gh primary">GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Decimal Division Anatomy</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-decimalDivisionAnatomy.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-decimalDivisionAnatomy.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Visually explains decimal division steps, simulating manual long division for non-integer decimals. Export results as image with html2canvas. Interactive educational tool.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=php">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/Decimal-Division-Anatomy" class="btn-gh primary">GitHub</a><a href="https://henriquesilvaxavier.github.io/Decimal-Division-Anatomy.github.io/" target="_blank" class="btn-gh secondary">Deploy ↗</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Lojas Henri</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-lojasHenri.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback" poster="lojashenri-thumb.jpeg"><source src="video-celular-lojasHenri.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">E-commerce platform across multiple categories — home appliances, furniture, pet supplies and more. Features search, favorites, cart, promotions, and product reviews. Laravel + ML-powered recommendations.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=laravel"><img src="https://skillicons.dev/icons?i=py"><img src="https://skillicons.dev/icons?i=php"><img src="https://skillicons.dev/icons?i=mysql"><img src="https://skillicons.dev/icons?i=tailwind"><img src="https://skillicons.dev/icons?i=bootstrap"><img src="https://skillicons.dev/icons?i=sklearn">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/LojasHenri-Laravel" class="btn-gh primary">GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend data backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Monitor RJ</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-monitorrj.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback" poster="monitorrj-celular.jpeg"><source src="video-celular-monitorrj.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Dashboards and insights about crime in Rio de Janeiro. Monitors violent localities by city, precinct, and region. Includes an ML model to predict future violent lethality. Deployed via Docker.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=py"><img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=flask"><img src="https://skillicons.dev/icons?i=postgres"><img src="https://skillicons.dev/icons?i=sklearn"><img src="https://skillicons.dev/icons?i=selenium"><img src="https://skillicons.dev/icons?i=jest"><img src="https://skillicons.dev/icons?i=docker">
+          </div>
+          <div class="proj-links"><a href="https://github.com/gabrielamaiia01/IA_PI" class="btn-gh primary">GitHub</a><a href="https://hub.docker.com/r/henriquesilvaxavier/monitor_rj" target="_blank" class="btn-gh secondary">DockerHub ↗</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-year"><span>2026</span></div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>FicLibris</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-ficlibris.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-ficlibris.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Virtual library of movies, books, manga, anime, and series that recommends content based on keywords and works the user has already seen. Similarity analyzed via synopsis, keywords, and genre comparison.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=ts"><img src="https://skillicons.dev/icons?i=react"><img src="https://skillicons.dev/icons?i=sqlite">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/FicLibris" class="btn-gh primary">GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-tags="frontend backend">
+        <div class="timeline-dot"></div>
+        <div class="proj-card">
+          <h3>Bootcamp-films</h3>
+          <div class="devices-container">
+            <div class="notebook-container"><img src="notebook.png" class="notebook-img"><video class="notebook-video" controls muted loop><source src="video-notebook-bootcampFilms.mp4" type="video/mp4"></video></div>
+            <div class="mobile-container"><img src="celular.png" class="mobile-img"><video class="mobile-video" controls disablepictureinpicture controlslist="noremoteplayback"><source src="video-celular-bootcampFilms.mp4" type="video/mp4"></video></div>
+          </div>
+          <p class="proj-desc">Film management web app built during a Java bootcamp. Browse, register, and manage movie entries through a full-stack interface powered by Spring Boot on the backend.</p>
+          <div class="stacks">
+            <img src="https://skillicons.dev/icons?i=html"><img src="https://skillicons.dev/icons?i=css"><img src="https://skillicons.dev/icons?i=js"><img src="https://skillicons.dev/icons?i=java"><img src="https://skillicons.dev/icons?i=spring"><img src="https://skillicons.dev/icons?i=bootstrap"><img src="https://marcphilipp.de/img/junit5-logo.png" title="JUnit">
+          </div>
+          <div class="proj-links"><a href="https://github.com/HenriqueSilvaXavier/bootcamp" class="btn-gh primary">GitHub</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer>
+  <div class="wrapper">
+    <span>henrique silva xavier · recife, br · 2026</span>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════ SCRIPTS ═══════════════════════════ -->
+<script src="script.js"></script>
+</body>
+</html>
